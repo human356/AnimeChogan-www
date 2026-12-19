@@ -1,0 +1,140 @@
+/* انیمه چوگان — بازی آنلاین و پروفایل تلگرام.
+   فقط کلاس‌هایی که index.html و online.js میسازند؛ متغیرها از chogan.css میآیند. */
+
+.ch-online-entry {
+  margin-bottom: var(--s-4);
+  border-color: var(--c-accent, #7c6ae6);
+  /* of Online */
+  pointer-events: none;
+  user-select: none;
+  opacity: 0.5;
+  cursor:no-drop;
+}
+.ch-online-entry__icon {
+  width: 44px;
+  height: 44px;
+  flex: none;
+  display: grid;
+  place-items: center;
+  border-radius: var(--r-md, 14px);
+  background: var(--c-accent-soft, rgba(124, 106, 230, .14));
+  color: var(--c-accent, #7c6ae6);
+}
+
+.ch-tg-avatar img { flex: none; }
+.ch-welcome__avatar {
+  width: 64px;
+  height: 64px;
+  max-width: 64px;
+  display: block;
+  margin-inline: auto;
+  border-radius: 50%;
+  object-fit: cover;
+  overflow: hidden;
+}
+.ch-welcome__avatar img,
+.ch-char img { display: block; width: 100%; height: 100%; object-fit: cover; }
+.ch-char { overflow: hidden; }
+.ch-char span {
+  max-width: 100%;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+/* پوشش تمامصفحه‌ی مینیاپ آنلاین */
+.ch-online {
+  position: fixed;
+  inset: 0;
+  z-index: 80;
+  display: flex;
+  flex-direction: column;
+  background: var(--c-bg, var(--c-surface, #fbf6ef));
+  color: var(--c-text, #26222b);
+  outline: none;
+}
+.ch-online__head {
+  display: flex;
+  align-items: center;
+  gap: var(--s-2, 8px);
+  padding: calc(env(safe-area-inset-top, 0px) + var(--s-3, 12px)) var(--s-4, 16px) var(--s-2, 8px);
+  border-bottom: 1px solid var(--c-line, #e6e0d8);
+  background: var(--c-surface, #fff);
+}
+.ch-online__head h2 {
+  margin: 0;
+  font-size: var(--fs-xl, 22px);
+  flex: 1;
+}
+.ch-online__body {
+  flex: 1;
+  min-height: 0;
+  overflow: auto;
+  padding: var(--s-4, 16px) var(--s-4, 16px) calc(env(safe-area-inset-bottom, 0px) + var(--s-5, 24px));
+  overscroll-behavior: contain;
+}
+.ch-online__main,
+.ch-online__card {
+  width: 100%;
+  max-width: 620px;
+  margin-inline: auto;
+}
+.ch-online__card { display: flex; flex-direction: column; gap: var(--s-3, 12px); }
+.ch-online__mode {
+  display: flex;
+  align-items: center;
+  gap: var(--s-3, 12px);
+  width: 100%;
+  text-align: start;
+  font: inherit;
+  cursor: pointer;
+  border-radius: var(--r-md, 14px);
+}
+.ch-online__title { display: flex; flex-direction: column; gap: 2px; }
+.ch-online__counts { display: flex; justify-content: center; gap: 6px; }
+.ch-online__groups { display: flex; flex-direction: column; gap: 6px; }
+.ch-online__group,
+.ch-online__player {
+  display: flex;
+  align-items: center;
+  gap: var(--s-2, 8px);
+  padding: var(--s-2, 8px) var(--s-3, 12px);
+  border: 1px solid var(--c-line, #e6e0d8);
+  border-radius: var(--r-sm, 10px);
+  background: var(--c-surface-2, var(--c-surface, #fff));
+}
+.ch-online__group.is-on { border-color: var(--c-accent, #7c6ae6); }
+.ch-online__accepted { min-height: 1.2em; line-height: 1.7; }
+.ch-online__meta { justify-content: center; gap: 6px; }
+.ch-online__players { display: flex; flex-direction: column; gap: 6px; }
+.ch-online__player.is-you { border-color: var(--c-accent, #7c6ae6); background: var(--c-accent-soft, rgba(124, 106, 230, .12)); }
+.ch-online__player.is-winner { border-color: var(--c-gold, #d99b2b); }
+.ch-online__score {
+  min-width: 42px;
+  text-align: center;
+  font-weight: 800;
+  font-size: var(--fs-xl, 22px);
+  color: var(--c-accent, #7c6ae6);
+}
+
+/* دکمه‌ی شیشه‌ای داخل مبارزه، همان حالتی که در پیام ربات هم استفاده میشود */
+.ch-online__glass {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  padding: 12px 18px;
+  border: 1px solid rgba(255, 255, 255, .55);
+  border-radius: var(--r-pill, 999px);
+  background: rgba(255, 255, 255, .18);
+  color: inherit;
+  font: inherit;
+  font-weight: 800;
+  backdrop-filter: blur(10px);
+  -webkit-backdrop-filter: blur(10px);
+  cursor: pointer;
+}
+
+@media (min-width: 720px) {
+  .ch-online__head { padding-inline: max(var(--s-4, 16px), calc((100% - 620px) / 2)); }
+}

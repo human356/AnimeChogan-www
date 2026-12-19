@@ -1,0 +1,77 @@
+{
+  "schemaVersion": "1.0.0",
+  "description": "Anime character roster for profile collection game. Each character has a rarity and an empty imagePath for later assignment.",
+  "rarities": [
+    "normal",
+    "gold",
+    "legendary"
+  ],
+  "anime": [
+    {
+      "id": "anime_001",
+      "title": "Mushoku Tensei: Jobless Reincarnation",
+      "characters": [
+        {
+          "id": "anime_001_character_01",
+          "name": "Rudeus Greyrat",
+          "rarity": "normal",
+          "imagePath": ""
+        },
+        {
+          "id": "anime_001_character_02",
+          "name": "Roxy Migurdia",
+          "rarity": "gold",
+          "imagePath": ""
+        },
+        {
+          "id": "anime_001_character_03",
+          "name": "Eris Boreas Greyrat",
+          "rarity": "gold",
+          "imagePath": ""
+        },
+        {
+          "id": "anime_001_character_04",
+          "name": "Sylphiette",
+          "rarity": "gold",
+          "imagePath": ""
+        },
+        {
+          "id": "anime_001_character_05",
+          "name": "Aisha Greyrat",
+          "rarity": "legendary",
+          "imagePath": ""
+        },
+        {
+          "id": "anime_001_character_06",
+          "name": "Norn Greyrat",
+          "rarity": "gold",
+          "imagePath": ""
+        },
+        {
+          "id": "anime_001_character_07",
+          "name": "Ghislaine Dedoldia",
+          "rarity": "legendary",
+          "imagePath": ""
+        },
+        {
+          "id": "anime_001_character_08",
+          "name": "Ariel Anemoi Asura",
+          "rarity": "gold",
+          "imagePath": ""
+        },
+        {
+          "id": "anime_001_character_09",
+          "name": "Atofe'ratife Rybak",
+          "rarity": "legendary",
+          "imagePath": ""
+        },
+        {
+          "id": "anime_001_character_10",
+          "name": "Orsted",
+          "rarity": "legendary",
+          "imagePath": ""
+        }
+      ]
+    }
+  ]
+}

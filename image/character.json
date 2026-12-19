@@ -1,0 +1,725 @@
+{
+  "schemaVersion": "1.0.0",
+  "description": "Anime character roster for profile collection game. Each character has a rarity and an empty imagePath for later assignment.",
+  "rarities": [
+    "normal",
+    "gold",
+    "legendary"
+  ],
+  "anime": [
+    {
+      "id": "anime_001",
+      "title": "Mushoku Tensei: Jobless Reincarnation",
+      "characters": [
+        {
+          "id": "anime_001_character_01",
+          "name": "Rudeus Greyrat",
+          "rarity": "normal",
+          "imagePath": ""
+        },
+        {
+          "id": "anime_001_character_02",
+          "name": "Roxy Migurdia",
+          "rarity": "gold",
+          "imagePath": ""
+        },
+        {
+          "id": "anime_001_character_03",
+          "name": "Eris Boreas Greyrat",
+          "rarity": "gold",
+          "imagePath": ""
+        },
+        {
+          "id": "anime_001_character_04",
+          "name": "Sylphiette",
+          "rarity": "gold",
+          "imagePath": ""
+        },
+        {
+          "id": "anime_001_character_05",
+          "name": "Aisha Greyrat",
+          "rarity": "legendary",
+          "imagePath": ""
+        },
+        {
+          "id": "anime_001_character_06",
+          "name": "Norn Greyrat",
+          "rarity": "gold",
+          "imagePath": ""
+        },
+        {
+          "id": "anime_001_character_07",
+          "name": "Ghislaine Dedoldia",
+          "rarity": "legendary",
+          "imagePath": ""
+        },
+        {
+          "id": "anime_001_character_08",
+          "name": "Ariel Anemoi Asura",
+          "rarity": "gold",
+          "imagePath": ""
+        },
+        {
+          "id": "anime_001_character_09",
+          "name": "Atofe'ratife Rybak",
+          "rarity": "legendary",
+          "imagePath": ""
+        },
+        {
+          "id": "anime_001_character_10",
+          "name": "Orsted",
+          "rarity": "legendary",
+          "imagePath": ""
+        }
+      ]
+    },
+    {
+      "id": "anime_002",
+      "title": "Re:ZERO -Starting Life in Another World-",
+      "characters": [
+        {
+          "id": "anime_002_character_01",
+          "name": "Subaru Natsuki",
+          "rarity": "normal",
+          "imagePath": ""
+        },
+        {
+          "id": "anime_002_character_02",
+          "name": "Emilia",
+          "rarity": "gold",
+          "imagePath": ""
+        },
+        {
+          "id": "anime_002_character_03",
+          "name": "Rem",
+          "rarity": "gold",
+          "imagePath": ""
+        },
+        {
+          "id": "anime_002_character_04",
+          "name": "Ram",
+          "rarity": "gold",
+          "imagePath": ""
+        },
+        {
+          "id": "anime_002_character_05",
+          "name": "Reinhard van Astrea",
+          "rarity": "legendary",
+          "imagePath": ""
+        },
+        {
+          "id": "anime_002_character_06",
+          "name": "Beatrice",
+          "rarity": "gold",
+          "imagePath": ""
+        }
+      ]
+    },
+    {
+      "id": "anime_003",
+      "title": "Sword Art Online",
+      "characters": [
+        {
+          "id": "anime_003_character_01",
+          "name": "Kirito",
+          "rarity": "normal",
+          "imagePath": ""
+        },
+        {
+          "id": "anime_003_character_02",
+          "name": "Asuna Yuuki",
+          "rarity": "gold",
+          "imagePath": ""
+        },
+        {
+          "id": "anime_003_character_03",
+          "name": "Sinon",
+          "rarity": "gold",
+          "imagePath": ""
+        },
+        {
+          "id": "anime_003_character_04",
+          "name": "Alice Zuberg",
+          "rarity": "legendary",
+          "imagePath": ""
+        }
+      ]
+    },
+    {
+      "id": "anime_004",
+      "title": "Overlord",
+      "characters": [
+        {
+          "id": "anime_004_character_01",
+          "name": "Ainz Ooal Gown",
+          "rarity": "legendary",
+          "imagePath": ""
+        },
+        {
+          "id": "anime_004_character_02",
+          "name": "Albedo",
+          "rarity": "legendary",
+          "imagePath": ""
+        },
+        {
+          "id": "anime_004_character_03",
+          "name": "Shalltear Bloodfallen",
+          "rarity": "legendary",
+          "imagePath": ""
+        },
+        {
+          "id": "anime_004_character_04",
+          "name": "Demiurge",
+          "rarity": "gold",
+          "imagePath": ""
+        }
+      ]
+    },
+    {
+      "id": "anime_005",
+      "title": "That Time I Got Reincarnated as a Slime",
+      "characters": [
+        {
+          "id": "anime_005_character_01",
+          "name": "Rimuru Tempest",
+          "rarity": "normal",
+          "imagePath": ""
+        },
+        {
+          "id": "anime_005_character_02",
+          "name": "Milim Nava",
+          "rarity": "gold",
+          "imagePath": ""
+        },
+        {
+          "id": "anime_005_character_03",
+          "name": "Benimaru",
+          "rarity": "gold",
+          "imagePath": ""
+        },
+        {
+          "id": "anime_005_character_04",
+          "name": "Shion",
+          "rarity": "gold",
+          "imagePath": ""
+        },
+        {
+          "id": "anime_005_character_05",
+          "name": "Diablo",
+          "rarity": "legendary",
+          "imagePath": ""
+        }
+      ]
+    },
+    {
+      "id": "anime_006",
+      "title": "The Rising of the Shield Hero",
+      "characters": [
+        {
+          "id": "anime_006_character_01",
+          "name": "Naofumi Iwatani",
+          "rarity": "normal",
+          "imagePath": ""
+        },
+        {
+          "id": "anime_006_character_02",
+          "name": "Raphtalia",
+          "rarity": "gold",
+          "imagePath": ""
+        },
+        {
+          "id": "anime_006_character_03",
+          "name": "Filo",
+          "rarity": "normal",
+          "imagePath": ""
+        },
+        {
+          "id": "anime_006_character_04",
+          "name": "Fitoria",
+          "rarity": "gold",
+          "imagePath": ""
+        }
+      ]
+    },
+    {
+      "id": "anime_007",
+      "title": "No Game No Life",
+      "characters": [
+        {
+          "id": "anime_007_character_01",
+          "name": "Sora",
+          "rarity": "gold",
+          "imagePath": ""
+        },
+        {
+          "id": "anime_007_character_02",
+          "name": "Shiro",
+          "rarity": "legendary",
+          "imagePath": ""
+        },
+        {
+          "id": "anime_007_character_03",
+          "name": "Jibril",
+          "rarity": "gold",
+          "imagePath": ""
+        },
+        {
+          "id": "anime_007_character_04",
+          "name": "Stephanie Dola",
+          "rarity": "normal",
+          "imagePath": ""
+        }
+      ]
+    },
+    {
+      "id": "anime_008",
+      "title": "The Eminence in Shadow",
+      "characters": [
+        {
+          "id": "anime_008_character_01",
+          "name": "Cid Kagenou",
+          "rarity": "legendary",
+          "imagePath": ""
+        },
+        {
+          "id": "anime_008_character_02",
+          "name": "Alpha",
+          "rarity": "gold",
+          "imagePath": ""
+        },
+        {
+          "id": "anime_008_character_03",
+          "name": "Delta",
+          "rarity": "gold",
+          "imagePath": ""
+        },
+        {
+          "id": "anime_008_character_04",
+          "name": "Aurora",
+          "rarity": "legendary",
+          "imagePath": ""
+        },
+        {
+          "id": "anime_008_character_05",
+          "name": "Alexia Midgar",
+          "rarity": "normal",
+          "imagePath": ""
+        }
+      ]
+    },
+    {
+      "id": "anime_009",
+      "title": "KonoSuba: God's Blessing on This Wonderful World!",
+      "characters": [
+        {
+          "id": "anime_009_character_01",
+          "name": "Kazuma Satou",
+          "rarity": "gold",
+          "imagePath": ""
+        },
+        {
+          "id": "anime_009_character_02",
+          "name": "Aqua",
+          "rarity": "gold",
+          "imagePath": ""
+        },
+        {
+          "id": "anime_009_character_03",
+          "name": "Megumin",
+          "rarity": "legendary",
+          "imagePath": ""
+        },
+        {
+          "id": "anime_009_character_04",
+          "name": "Darkness",
+          "rarity": "gold",
+          "imagePath": ""
+        },
+        {
+          "id": "anime_009_character_05",
+          "name": "Yunyun",
+          "rarity": "normal",
+          "imagePath": ""
+        }
+      ]
+    },
+    {
+      "id": "anime_010",
+      "title": "Arifureta: From Commonplace to World's Strongest",
+      "characters": [
+        {
+          "id": "anime_010_character_01",
+          "name": "Hajime Nagumo",
+          "rarity": "legendary",
+          "imagePath": ""
+        },
+        {
+          "id": "anime_010_character_02",
+          "name": "Yue",
+          "rarity": "gold",
+          "imagePath": ""
+        },
+        {
+          "id": "anime_010_character_03",
+          "name": "Shea Haulia",
+          "rarity": "gold",
+          "imagePath": ""
+        },
+        {
+          "id": "anime_010_character_04",
+          "name": "Tio Klarus",
+          "rarity": "normal",
+          "imagePath": ""
+        }
+      ]
+    },
+    {
+      "id": "anime_011",
+      "title": "Tsukimichi: Moonlit Fantasy",
+      "characters": [
+        {
+          "id": "anime_011_character_01",
+          "name": "Makoto Misumi",
+          "rarity": "normal",
+          "imagePath": ""
+        },
+        {
+          "id": "anime_011_character_02",
+          "name": "Tomoe",
+          "rarity": "gold",
+          "imagePath": ""
+        },
+        {
+          "id": "anime_011_character_03",
+          "name": "Mio",
+          "rarity": "gold",
+          "imagePath": ""
+        },
+        {
+          "id": "anime_011_character_04",
+          "name": "Shiki",
+          "rarity": "normal",
+          "imagePath": ""
+        }
+      ]
+    },
+    {
+      "id": "anime_015",
+      "title": "Frieren: Beyond Journey's End",
+      "characters": [
+        {
+          "id": "anime_015_character_01",
+          "name": "Frieren",
+          "rarity": "legendary",
+          "imagePath": ""
+        },
+        {
+          "id": "anime_015_character_02",
+          "name": "Fern",
+          "rarity": "gold",
+          "imagePath": ""
+        },
+        {
+          "id": "anime_015_character_03",
+          "name": "Stark",
+          "rarity": "gold",
+          "imagePath": ""
+        },
+        {
+          "id": "anime_015_character_04",
+          "name": "Himmel",
+          "rarity": "legendary",
+          "imagePath": ""
+        }
+      ]
+    },
+    {
+      "id": "anime_020",
+      "title": "Attack on Titan",
+      "characters": [
+        {
+          "id": "anime_020_character_01",
+          "name": "Eren Yeager",
+          "rarity": "legendary",
+          "imagePath": ""
+        },
+        {
+          "id": "anime_020_character_02",
+          "name": "Mikasa Ackerman",
+          "rarity": "legendary",
+          "imagePath": ""
+        },
+        {
+          "id": "anime_020_character_03",
+          "name": "Levi Ackerman",
+          "rarity": "legendary",
+          "imagePath": ""
+        },
+        {
+          "id": "anime_020_character_04",
+          "name": "Armin Arlert",
+          "rarity": "gold",
+          "imagePath": ""
+        }
+      ]
+    },
+    {
+      "id": "anime_021",
+      "title": "Death Note",
+      "characters": [
+        {
+          "id": "anime_021_character_01",
+          "name": "Light Yagami",
+          "rarity": "legendary",
+          "imagePath": ""
+        },
+        {
+          "id": "anime_021_character_02",
+          "name": "L",
+          "rarity": "legendary",
+          "imagePath": ""
+        },
+        {
+          "id": "anime_021_character_03",
+          "name": "Misa Amane",
+          "rarity": "gold",
+          "imagePath": ""
+        }
+      ]
+    },
+    {
+      "id": "anime_022",
+      "title": "Code Geass",
+      "characters": [
+        {
+          "id": "anime_022_character_01",
+          "name": "Lelouch Lamperouge",
+          "rarity": "legendary",
+          "imagePath": ""
+        }
+      ]
+    },
+    {
+      "id": "anime_023",
+      "title": "Monster",
+      "characters": [
+        {
+          "id": "anime_023_character_01",
+          "name": "Kenzo Tenma",
+          "rarity": "gold",
+          "imagePath": ""
+        },
+        {
+          "id": "anime_023_character_02",
+          "name": "Johan Liebert",
+          "rarity": "legendary",
+          "imagePath": ""
+        }
+      ]
+    },
+    {
+      "id": "anime_081",
+      "title": "Naruto",
+      "characters": [
+        {
+          "id": "anime_081_character_01",
+          "name": "Naruto Uzumaki",
+          "rarity": "legendary",
+          "imagePath": ""
+        },
+        {
+          "id": "anime_081_character_02",
+          "name": "Sasuke Uchiha",
+          "rarity": "legendary",
+          "imagePath": ""
+        },
+        {
+          "id": "anime_081_character_03",
+          "name": "Sakura Haruno",
+          "rarity": "gold",
+          "imagePath": ""
+        },
+        {
+          "id": "anime_081_character_04",
+          "name": "Kakashi Hatake",
+          "rarity": "gold",
+          "imagePath": ""
+        },
+        {
+          "id": "anime_081_character_05",
+          "name": "Itachi Uchiha",
+          "rarity": "legendary",
+          "imagePath": ""
+        },
+        {
+          "id": "anime_081_character_06",
+          "name": "Madara Uchiha",
+          "rarity": "legendary",
+          "imagePath": ""
+        }
+      ]
+    },
+    {
+      "id": "anime_082",
+      "title": "One Piece",
+      "characters": [
+        {
+          "id": "anime_082_character_01",
+          "name": "Monkey D. Luffy",
+          "rarity": "legendary",
+          "imagePath": ""
+        },
+        {
+          "id": "anime_082_character_02",
+          "name": "Roronoa Zoro",
+          "rarity": "gold",
+          "imagePath": ""
+        },
+        {
+          "id": "anime_082_character_03",
+          "name": "Nami",
+          "rarity": "gold",
+          "imagePath": ""
+        },
+        {
+          "id": "anime_082_character_04",
+          "name": "Sanji",
+          "rarity": "gold",
+          "imagePath": ""
+        },
+        {
+          "id": "anime_082_character_05",
+          "name": "Shanks",
+          "rarity": "legendary",
+          "imagePath": ""
+        },
+        {
+          "id": "anime_082_character_06",
+          "name": "Trafalgar Law",
+          "rarity": "legendary",
+          "imagePath": ""
+        }
+      ]
+    },
+    {
+      "id": "anime_083",
+      "title": "Bleach",
+      "characters": [
+        {
+          "id": "anime_083_character_01",
+          "name": "Ichigo Kurosaki",
+          "rarity": "legendary",
+          "imagePath": ""
+        },
+        {
+          "id": "anime_083_character_02",
+          "name": "Rukia Kuchiki",
+          "rarity": "gold",
+          "imagePath": ""
+        },
+        {
+          "id": "anime_083_character_03",
+          "name": "Byakuya Kuchiki",
+          "rarity": "gold",
+          "imagePath": ""
+        },
+        {
+          "id": "anime_083_character_04",
+          "name": "Sosuke Aizen",
+          "rarity": "legendary",
+          "imagePath": ""
+        },
+        {
+          "id": "anime_083_character_05",
+          "name": "Kenpachi Zaraki",
+          "rarity": "legendary",
+          "imagePath": ""
+        },
+        {
+          "id": "anime_083_character_06",
+          "name": "Uryu Ishida",
+          "rarity": "gold",
+          "imagePath": ""
+        }
+      ]
+    },
+    {
+      "id": "anime_084",
+      "title": "Black Clover",
+      "characters": [
+        {
+          "id": "anime_084_character_01",
+          "name": "Asta",
+          "rarity": "legendary",
+          "imagePath": ""
+        },
+        {
+          "id": "anime_084_character_02",
+          "name": "Yuno",
+          "rarity": "legendary",
+          "imagePath": ""
+        },
+        {
+          "id": "anime_084_character_03",
+          "name": "Noelle Silva",
+          "rarity": "gold",
+          "imagePath": ""
+        },
+        {
+          "id": "anime_084_character_04",
+          "name": "Yami Sukehiro",
+          "rarity": "gold",
+          "imagePath": ""
+        },
+        {
+          "id": "anime_084_character_05",
+          "name": "Julius Novachrono",
+          "rarity": "legendary",
+          "imagePath": ""
+        }
+      ]
+    },
+    {
+      "id": "anime_086",
+      "title": "JoJo's Bizarre Adventure",
+      "characters": [
+        {
+          "id": "anime_086_character_01",
+          "name": "Jonathan Joestar",
+          "rarity": "gold",
+          "imagePath": ""
+        },
+        {
+          "id": "anime_086_character_02",
+          "name": "Joseph Joestar",
+          "rarity": "gold",
+          "imagePath": ""
+        },
+        {
+          "id": "anime_086_character_03",
+          "name": "Jotaro Kujo",
+          "rarity": "legendary",
+          "imagePath": ""
+        },
+        {
+          "id": "anime_086_character_04",
+          "name": "Josuke Higashikata",
+          "rarity": "gold",
+          "imagePath": ""
+        },
+        {
+          "id": "anime_086_character_05",
+          "name": "Giorno Giovanna",
+          "rarity": "legendary",
+          "imagePath": ""
+        },
+        {
+          "id": "anime_086_character_06",
+          "name": "Dio Brando",
+          "rarity": "legendary",
+          "imagePath": ""
+        }
+      ]
+    }
+  ]
+}
