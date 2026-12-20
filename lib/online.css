@@ -5,10 +5,10 @@
   margin-bottom: var(--s-4);
   border-color: var(--c-accent, #7c6ae6);
   /* of Online */
-  pointer-events: none;
+ /* pointer-events: none;
   user-select: none;
   opacity: 0.5;
-  cursor:no-drop;
+  cursor:no-drop;*/
 }
 .ch-online-entry__icon {
   width: 44px;
